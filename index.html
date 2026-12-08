@@ -1,0 +1,1538 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Envita Albuquerque — Full-Stack Developer &amp; MCA Graduate</title>
+    <meta
+      name="description"
+      content="Portfolio of Envita Albuquerque: MCA graduate, full-stack web developer (MERN, Python Django, PHP &amp; MySQL), data validation specialist, and executive operations coordinator."
+    />
+    <meta property="og:title" content="Envita Albuquerque — Full-Stack Developer &amp; MCA Graduate" />
+    <meta
+      property="og:description"
+      content="Explore full-stack projects, professional experience, academic honours, certifications, and resume of Envita Albuquerque."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Fraunces', 'Georgia', 'serif'],
+              sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: #f7f7f9;
+        color: #111116;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: 'Fraunces', Georgia, serif;
+      }
+
+      @keyframes marquee-scroll {
+        0% {
+          transform: translateX(0%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .animate-marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee-scroll 38s linear infinite;
+      }
+
+      .animate-marquee:hover {
+        animation-play-state: paused;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+          transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .fade-swap {
+        animation: fadeSwap 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      @keyframes fadeSwap {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .animate-marquee {
+          animation: none;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        .fade-swap {
+          animation: none;
+        }
+      }
+
+      @media print {
+        body > *:not(#resume-print-sheet) {
+          display: none !important;
+        }
+        #resume-print-sheet {
+          display: block !important;
+          position: static !important;
+          background: white !important;
+          color: #111116 !important;
+          padding: 0 !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#F7F7F9] text-[#111116] antialiased selection:bg-[#4F46E5]/20 selection:text-[#3730A3]">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0E0E12]/95 backdrop-blur-md">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+        <a
+          href="#about"
+          class="font-display text-lg font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#818CF8]"
+        >
+          Envita Albuquerque
+        </a>
+
+        <nav
+          aria-label="Primary navigation"
+          class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300"
+        >
+          <a
+            href="#about"
+            class="relative py-1 transition-colors duration-150 hover:text-white whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#818CF8] after:transition-all after:duration-200 hover:after:w-full"
+            >About</a
+          >
+          <a
+            href="#projects"
+            class="relative py-1 transition-colors duration-150 hover:text-white whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#818CF8] after:transition-all after:duration-200 hover:after:w-full"
+            >Projects</a
+          >
+          <a
+            href="#experience"
+            class="relative py-1 transition-colors duration-150 hover:text-white whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#818CF8] after:transition-all after:duration-200 hover:after:w-full"
+            >Experience</a
+          >
+          <a
+            href="#credentials"
+            class="relative py-1 transition-colors duration-150 hover:text-white whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#818CF8] after:transition-all after:duration-200 hover:after:w-full"
+            >Credentials</a
+          >
+          <a
+            href="#contact"
+            class="relative py-1 transition-colors duration-150 hover:text-white whitespace-nowrap shrink-0 after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#818CF8] after:transition-all after:duration-200 hover:after:w-full"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            id="open-resume-nav"
+            class="hidden sm:inline-flex items-center justify-center rounded-lg bg-[#4F46E5] px-4 py-2 text-xs font-semibold text-white transition-colors duration-150 hover:bg-[#4338CA] whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            View Resume
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+            class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-white md:hidden cursor-pointer"
+          >
+            <svg id="icon-menu" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scroll Progress Hairline -->
+      <div
+        id="scroll-progress"
+        aria-hidden="true"
+        class="h-[2px] w-full origin-left bg-gradient-to-r from-[#4F46E5] via-[#0D9488] to-[#E11D48]"
+        style="transform: scaleX(0)"
+      ></div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-drawer" class="hidden border-t border-white/10 bg-[#14141B] px-4 py-4 md:hidden">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
+          <a href="#about" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-zinc-200 hover:bg-white/10 hover:text-white">About</a>
+          <a href="#projects" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-zinc-200 hover:bg-white/10 hover:text-white">Projects</a>
+          <a href="#experience" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-zinc-200 hover:bg-white/10 hover:text-white">Experience</a>
+          <a href="#credentials" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-zinc-200 hover:bg-white/10 hover:text-white">Credentials</a>
+          <a href="#contact" class="mobile-nav-link flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-zinc-200 hover:bg-white/10 hover:text-white">Contact</a>
+          <button
+            type="button"
+            id="open-resume-mobile"
+            class="mt-2 flex min-h-[44px] items-center justify-center rounded-lg bg-[#4F46E5] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#4338CA] cursor-pointer"
+          >
+            View Resume
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="about" class="relative overflow-hidden border-b border-white/10 bg-[#0E0E12] text-zinc-100">
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -top-28 -left-24 h-[28rem] w-[28rem] rounded-full opacity-25 blur-3xl"
+          style="background: radial-gradient(circle, #4F46E5 0%, transparent 70%)"
+        ></div>
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute top-24 -right-20 h-[26rem] w-[26rem] rounded-full opacity-20 blur-3xl"
+          style="background: radial-gradient(circle, #0D9488 0%, transparent 70%)"
+        ></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 pt-12 pb-12 sm:px-6 lg:px-8 lg:pt-16 lg:pb-16">
+          <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-stretch lg:gap-12">
+            <!-- Left Typographic Monograph -->
+            <div class="flex flex-col justify-between lg:col-span-7">
+              <div>
+                <p class="text-sm font-medium tracking-wide text-[#A5B4FC]">
+                  MCA Graduate · Mangalore, India
+                </p>
+
+                <h1
+                  class="mt-4 max-w-2xl font-display font-semibold tracking-tight text-white leading-[1.05]"
+                  style="font-size: clamp(2.35rem, 4.4vw, 3.85rem); text-wrap: balance"
+                >
+                  Crafting <em class="font-normal italic text-[#A5B4FC]">full-stack</em> web systems with <em class="font-normal italic text-[#5EEAD4]">clarity</em> &amp; precision.
+                </h1>
+
+                <p class="mt-6 max-w-xl text-base leading-[1.7] tracking-[0.01em] text-zinc-300 sm:text-[17px]">
+                  MCA graduate with a strong foundation in relational and document databases (MySQL, MongoDB), full-stack web development, and structured problem-solving. Built four end-to-end applications across PHP, Python (Django), and the MERN stack, paired with hands-on experience in data validation, annotation, and executive coordination.
+                </p>
+
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <a
+                    href="#projects"
+                    class="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#4F46E5] px-5 py-2.5 text-sm font-semibold text-white transition-all duration-150 hover:-translate-y-0.5 hover:bg-[#4338CA] whitespace-nowrap shrink-0"
+                  >
+                    Explore Selected Work
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 7l10 10M17 7v10H7" />
+                    </svg>
+                  </a>
+
+                  <button
+                    type="button"
+                    id="open-resume-hero"
+                    class="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-150 hover:-translate-y-0.5 hover:border-white/35 hover:bg-white/10 whitespace-nowrap shrink-0 cursor-pointer"
+                  >
+                    <svg class="h-4 w-4 text-[#A5B4FC]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" />
+                    </svg>
+                    Resume &amp; Print PDF
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive 3-Pillar Discipline Tabs -->
+              <div class="mt-10 border-t border-white/10 pt-6">
+                <div id="hero-pillar-tabs" role="tablist" aria-label="Core disciplines" class="flex flex-wrap items-center gap-x-6 gap-y-2"></div>
+                <div id="hero-pillar-panel" class="mt-4"></div>
+              </div>
+            </div>
+
+            <!-- Right Interactive Project Folio Deck -->
+            <div class="lg:col-span-5 flex flex-col justify-between">
+              <div class="relative flex flex-1 flex-col justify-between rounded-2xl border border-white/15 bg-[#16161D] p-5 sm:p-6">
+                <div class="flex items-center justify-between gap-3 pb-4">
+                  <span id="deck-counter" class="font-mono text-xs font-medium text-zinc-400">
+                    Featured Folio · 01 / 04
+                  </span>
+                  <div id="deck-dots" class="flex items-center gap-1.5"></div>
+                </div>
+
+                <div id="deck-stage" class="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10 bg-zinc-900"></div>
+
+                <div class="mt-4 flex items-center justify-between gap-4 pt-1">
+                  <p id="deck-summary" class="line-clamp-2 text-xs leading-relaxed text-zinc-400"></p>
+                  <button
+                    type="button"
+                    id="deck-next-btn"
+                    aria-label="Next project preview"
+                    class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-white transition-colors hover:bg-white/15 cursor-pointer"
+                  >
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+
+                <a
+                  href="#projects"
+                  class="mt-4 inline-flex items-center justify-between border-t border-white/10 pt-3.5 text-xs font-semibold text-[#A5B4FC] transition-colors hover:text-white"
+                >
+                  <span>Open Full Project Case Studies</span>
+                  <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-Column Quantitative Proof Strip -->
+          <div class="mt-12 grid grid-cols-2 gap-4 border-t border-white/10 pt-8 sm:grid-cols-4 sm:gap-6">
+            <div class="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4 transition-transform duration-200 hover:-translate-y-1 hover:border-white/25">
+              <div class="font-display text-3xl font-semibold tracking-tight tabular-nums sm:text-4xl text-[#38BDF8]">04</div>
+              <div class="mt-1 text-sm font-semibold text-white">Full-Stack Systems</div>
+              <div class="mt-0.5 text-xs text-zinc-400">MERN, Django &amp; PHP</div>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4 transition-transform duration-200 hover:-translate-y-1 hover:border-white/25">
+              <div class="font-display text-3xl font-semibold tracking-tight tabular-nums sm:text-4xl text-[#34D399]">8.07</div>
+              <div class="mt-1 text-sm font-semibold text-white">MCA CGPA</div>
+              <div class="mt-0.5 text-xs text-zinc-400">St Agnes College, 2025</div>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4 transition-transform duration-200 hover:-translate-y-1 hover:border-white/25">
+              <div class="font-display text-3xl font-semibold tracking-tight tabular-nums sm:text-4xl text-[#FB7185]">8.41</div>
+              <div class="mt-1 text-sm font-semibold text-white">BCA CGPA</div>
+              <div class="mt-0.5 text-xs text-zinc-400">Distinction Merit</div>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4 transition-transform duration-200 hover:-translate-y-1 hover:border-white/25">
+              <div class="font-display text-3xl font-semibold tracking-tight tabular-nums sm:text-4xl text-[#FBBF24]">05</div>
+              <div class="mt-1 text-sm font-semibold text-white">Certifications</div>
+              <div class="mt-0.5 text-xs text-zinc-400">ISRO, Google &amp; Coursera</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Editorial Marquee Ribbon -->
+        <div aria-hidden="true" class="overflow-hidden border-t border-white/10 bg-[#14141B] py-3.5">
+          <div id="marquee-track" class="animate-marquee flex items-center gap-8 text-xs font-medium text-zinc-300"></div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="border-b border-zinc-200 bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <p class="text-sm font-semibold text-[#4F46E5]">Selected Engineering Work</p>
+              <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl" style="text-wrap: balance">
+                Four Full-Stack <em class="font-normal italic text-[#4F46E5]">Systems</em>
+              </h2>
+              <p class="mt-3 max-w-xl text-base leading-relaxed text-zinc-600">
+                Built independently across PHP, Python (Django), and the MERN stack—each structured around separated Admin and User workflows.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 self-start lg:self-auto">
+              <div id="project-filters" role="group" aria-label="Filter projects by technology stack" class="inline-flex flex-wrap items-center gap-1 rounded-xl bg-zinc-100 p-1"></div>
+
+              <div role="group" aria-label="Project view layout" class="inline-flex items-center gap-1 rounded-xl bg-zinc-100 p-1">
+                <button
+                  type="button"
+                  id="view-bento-btn"
+                  class="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-zinc-950 shadow-sm transition-colors cursor-pointer"
+                >
+                  Bento
+                </button>
+                <button
+                  type="button"
+                  id="view-index-btn"
+                  class="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-600 transition-colors hover:text-zinc-950 cursor-pointer"
+                >
+                  Index
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="projects-container" class="mt-10"></div>
+        </div>
+      </section>
+
+      <!-- Experience & Technical Stack -->
+      <section id="experience" class="border-b border-zinc-200 bg-[#F7F7F9] py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-14">
+            <!-- Sticky Editorial Spine -->
+            <div class="lg:sticky lg:top-24 lg:col-span-5">
+              <div class="reveal">
+                <p class="text-sm font-semibold text-[#4F46E5]">Career &amp; Craft</p>
+                <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl" style="text-wrap: balance">
+                  Where <em class="font-normal italic text-[#4F46E5]">structured code</em> meets executive execution.
+                </h2>
+                <p class="mt-3 text-base leading-relaxed text-zinc-600">
+                  Combining rigorous data validation practices with executive coordination, admissions support, and full-stack software engineering.
+                </p>
+              </div>
+
+              <div class="reveal mt-8 rounded-2xl border border-zinc-200 bg-white p-6">
+                <div class="mb-4 flex items-center justify-between border-b border-zinc-100 pb-3">
+                  <span class="font-mono text-xs font-medium text-zinc-500">Technical Stack &amp; Skills</span>
+                </div>
+                <dl id="skills-list" class="divide-y divide-zinc-100"></dl>
+              </div>
+            </div>
+
+            <!-- Editorial Experience Dossier -->
+            <div class="lg:col-span-7">
+              <div id="experience-list" class="divide-y divide-zinc-200 border-t border-b border-zinc-200"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education, Certifications & Honours -->
+      <section id="credentials" class="border-b border-zinc-200 bg-white py-16 sm:py-24">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p class="text-sm font-semibold text-[#E11D48]">Academic Foundation</p>
+              <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-zinc-950 sm:text-4xl" style="text-wrap: balance">
+                Education, <em class="font-normal italic text-[#E11D48]">Credentials</em> &amp; Honours
+              </h2>
+            </div>
+            <p class="max-w-md text-sm leading-relaxed text-zinc-600">
+              Postgraduate and undergraduate computer applications distinction paired with research, leadership, and industry certifications.
+            </p>
+          </div>
+
+          <div id="education-grid" class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3"></div>
+
+          <div class="mt-14">
+            <div class="flex items-center justify-between border-b border-zinc-200 pb-4 lg:hidden">
+              <div class="inline-flex rounded-xl bg-zinc-100 p-1">
+                <button
+                  type="button"
+                  id="cred-tab-certs"
+                  class="rounded-lg bg-white px-3.5 py-2 text-xs font-semibold text-zinc-950 shadow-sm cursor-pointer"
+                >
+                  Certifications (05)
+                </button>
+                <button
+                  type="button"
+                  id="cred-tab-ach"
+                  class="rounded-lg px-3.5 py-2 text-xs font-semibold text-zinc-600 cursor-pointer"
+                >
+                  Honours &amp; Leadership (06)
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-1 gap-10 lg:mt-0 lg:grid-cols-12 lg:gap-12">
+              <div id="certs-column" class="lg:col-span-6">
+                <h3 class="font-display text-2xl font-semibold tracking-tight text-zinc-950">
+                  Verified Certifications
+                </h3>
+                <p class="mt-1.5 text-sm text-zinc-600">
+                  Continuous training across full-stack React engineering, AI foundations, cybersecurity, and digital marketing.
+                </p>
+                <div id="certs-list" class="mt-5 divide-y divide-zinc-200 border-t border-b border-zinc-200"></div>
+              </div>
+
+              <div id="achievements-column" class="hidden lg:block lg:col-span-6">
+                <h3 class="font-display text-2xl font-semibold tracking-tight text-zinc-950">
+                  Achievements &amp; Leadership
+                </h3>
+                <p class="mt-1.5 text-sm text-zinc-600">
+                  Academic distinctions, elected leadership, and research contributions across postgraduate and undergraduate studies.
+                </p>
+                <ul id="achievements-list" class="mt-5 divide-y divide-zinc-200 border-t border-b border-zinc-200"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="relative overflow-hidden bg-[#0E0E12] py-16 text-zinc-100 sm:py-24">
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -bottom-32 left-1/3 h-96 w-96 rounded-full opacity-20 blur-3xl"
+          style="background: radial-gradient(circle, #4F46E5 0%, transparent 70%)"
+        ></div>
+
+        <div class="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <div class="reveal">
+            <p class="text-sm font-semibold text-[#A5B4FC]">Get in Touch</p>
+            <h2 class="mt-2 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl" style="text-wrap: balance">
+              Open to <em class="font-normal italic text-[#5EEAD4]">growth-focused</em> technical &amp; operations roles.
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-zinc-300">
+              Available for software development opportunities, full-stack engineering roles, and data/operations collaborations. The quickest way to reach me is by email. You can also view or save my resume below.
+            </p>
+
+            <div class="mt-8 space-y-3">
+              <div class="flex items-center justify-between gap-3 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5">
+                <a
+                  href="mailto:envitaalbuquerque49892@gmail.com"
+                  class="flex min-w-0 items-center gap-3 text-sm font-medium text-white hover:text-[#A5B4FC]"
+                >
+                  <svg class="h-4 w-4 shrink-0 text-[#A5B4FC]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <span class="truncate">envitaalbuquerque49892@gmail.com</span>
+                </a>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2.5 py-1 text-xs font-medium text-zinc-200 transition-colors hover:bg-white/10 whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                id="open-resume-contact"
+                class="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#4F46E5] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#4338CA] whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                View Resume
+              </button>
+              <button
+                type="button"
+                id="share-link-btn"
+                class="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                Share Portfolio Link
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#09090C] py-8">
+      <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 text-xs text-zinc-400 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <p class="font-medium text-zinc-200">Envita Albuquerque · MCA Graduate &amp; Full-Stack Developer</p>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+          <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+          <a href="#credentials" class="hover:text-white transition-colors">Credentials</a>
+          <button type="button" id="open-resume-footer" class="font-medium text-[#A5B4FC] hover:text-white transition-colors cursor-pointer">
+            View / Print Resume
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Architecture Modal -->
+    <div
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="project-modal-title"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/70 p-4 backdrop-blur-sm"
+    >
+      <div
+        id="project-modal-card"
+        class="fade-swap relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl sm:p-8"
+      ></div>
+    </div>
+
+    <!-- Print-Ready Resume Modal -->
+    <div
+      id="resume-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="resume-modal-title"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/75 p-4 backdrop-blur-sm"
+    >
+      <div class="fade-swap flex h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-zinc-200 px-5 py-4 sm:px-6">
+          <div>
+            <h2 id="resume-modal-title" class="font-display text-lg font-bold tracking-tight text-zinc-950">
+              Envita Albuquerque — Curriculum Vitae
+            </h2>
+            <p class="text-xs text-zinc-500">Phone-free public resume · Print or Save as PDF</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <button
+              type="button"
+              id="print-resume-btn"
+              class="inline-flex min-h-[38px] items-center gap-1.5 rounded-lg bg-[#4F46E5] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#4338CA] whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Print / Save as PDF
+            </button>
+            <button
+              type="button"
+              id="close-resume-btn"
+              aria-label="Close resume viewer"
+              class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-200 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950 cursor-pointer"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <div id="resume-modal-body" class="flex-1 overflow-y-auto bg-zinc-100 p-4 sm:p-8"></div>
+      </div>
+    </div>
+
+    <!-- Hidden Print Target (used only during window.print()) -->
+    <div id="resume-print-sheet" class="hidden"></div>
+
+    <script>
+      const EMAIL = 'envitaalbuquerque49892@gmail.com';
+
+      const HERO_PILLARS = [
+        {
+          id: 'engineering',
+          label: 'Full-Stack Engineering',
+          headline: 'End-to-End Web Architecture',
+          description:
+            'Designed and built multi-module applications featuring secure authentication, role-separated Admin and User portals, automated invoicing, and real-time database tracking.',
+          specs: [
+            { label: 'Frontend', value: 'React.js, HTML, JavaScript, UI/UX' },
+            { label: 'Backend', value: 'Node.js, Express.js, Python (Django), PHP' },
+            { label: 'Databases', value: 'MongoDB, MySQL (XAMPP)' },
+          ],
+        },
+        {
+          id: 'validation',
+          label: 'Data Quality & AI Literacy',
+          headline: 'Precision Validation & Annotation',
+          description:
+            'Applied strict quality assurance frameworks at Entrupy India Private Limited to validate and annotate luxury item datasets with consistent, error-free accuracy.',
+          specs: [
+            { label: 'Tenure', value: 'Entrupy India Pvt. Ltd. (2025 – 2026)' },
+            { label: 'Core Focus', value: 'Dataset Consistency & Error-Free QA' },
+            { label: 'Research', value: 'AI Job Creation vs Displacement Paper' },
+          ],
+        },
+        {
+          id: 'operations',
+          label: 'Executive Operations',
+          headline: 'Coordination & Design Execution',
+          description:
+            "Serving as Director's Secretary at St Joseph's Institute of Management—orchestrating leadership schedules, institutional correspondence, admissions inquiries, and event collateral.",
+          specs: [
+            { label: 'Current Role', value: "St Joseph's Institute of Management (2026–Present)" },
+            { label: 'Scope', value: 'Executive Scheduling, Vendors & Admissions' },
+            { label: 'Creative', value: 'Event Banners & Promotional Collateral' },
+          ],
+        },
+      ];
+
+      const PROJECTS = [
+        {
+          id: 'dress-shop',
+          index: '01',
+          title: 'Dress Shop Management System',
+          category: 'mern',
+          stackLabel: 'MongoDB · Express.js · React.js · Node.js',
+          summary:
+            'Full-stack fashion e-commerce platform connecting shoppers and store administrators with real-time stock control and secure checkout.',
+          modules: ['Customer Storefront', 'Admin Inventory Console', 'Payment & Order Engine'],
+          highlights: [
+            'Developed an end-to-end e-commerce platform tailored for fashion clothing retail.',
+            'Built dedicated User and Admin modules for product catalog management and live order tracking.',
+            'Integrated a secure payment gateway paired with real-time inventory synchronization.',
+          ],
+          architectureNodes: [
+            { layer: 'Client Interface', detail: 'React.js storefront & admin order dashboard' },
+            { layer: 'API Layer', detail: 'Express.js & Node.js REST endpoints with checkout hooks' },
+            { layer: 'Data Store', detail: 'MongoDB collections for products, orders, and stock' },
+          ],
+          accentHex: '#E11D48',
+          bgGradient: 'linear-gradient(135deg, #4C0519 0%, #9F1239 45%, #E11D48 100%)',
+        },
+        {
+          id: 'car-rental',
+          index: '02',
+          title: 'Car Rental Management System',
+          category: 'django',
+          stackLabel: 'Python · Django',
+          summary:
+            'Web operations suite enabling rental agencies to oversee vehicle availability, customer reservations, and automated billing.',
+          modules: ['User Vehicle Booking', 'Admin Fleet Manager', 'Automated Invoicing'],
+          highlights: [
+            'Built a comprehensive web platform for car rental businesses to manage bookings and fleet inventory.',
+            'Developed an Admin module for fleet management alongside a User module for vehicle reservations.',
+            'Implemented automated invoicing and instant booking confirmation workflows.',
+          ],
+          architectureNodes: [
+            { layer: 'Reservation Portal', detail: 'Django templates for vehicle browsing and booking' },
+            { layer: 'Business Logic', detail: 'Python/Django views handling availability & billing' },
+            { layer: 'Fleet Records', detail: 'Relational schema for vehicles, bookings, and invoices' },
+          ],
+          accentHex: '#2563EB',
+          bgGradient: 'linear-gradient(135deg, #0F172A 0%, #1E3A8A 50%, #2563EB 100%)',
+        },
+        {
+          id: 'blood-bank',
+          index: '03',
+          title: 'Blood Bank Management System',
+          category: 'php',
+          stackLabel: 'PHP · MySQL · XAMPP',
+          summary:
+            'Three-tier healthcare coordination platform linking blood donors, blood banks, and recipients with live unit tracking.',
+          modules: ['Blood Bank Portal', 'Donor / Recipient User', 'System Admin'],
+          highlights: [
+            'Built a centralized web platform connecting blood donors directly with recipients.',
+            'Architected three distinct access modules: Blood Bank, User, and Admin.',
+            'Added secure role-based authentication and real-time tracking of blood unit availability.',
+          ],
+          architectureNodes: [
+            { layer: 'Role Portals', detail: 'Blood Bank, User, and Admin authenticated views' },
+            { layer: 'Server Logic', detail: 'PHP session management and request validation' },
+            { layer: 'Database', detail: 'MySQL unit stock tables hosted via XAMPP' },
+          ],
+          accentHex: '#0D9488',
+          bgGradient: 'linear-gradient(135deg, #042F2E 0%, #115E59 50%, #0D9488 100%)',
+        },
+        {
+          id: 'travel-management',
+          index: '04',
+          title: 'Travel Management System',
+          category: 'php',
+          stackLabel: 'PHP · MySQL · XAMPP',
+          summary:
+            'Responsive travel booking platform enabling travelers to explore destinations while administrators manage packages and reservations.',
+          modules: ['Trip Booking Portal', 'Admin Destination Manager', 'Responsive UI'],
+          highlights: [
+            'Designed an organized web system for booking and administering travel packages and services.',
+            'Built a User module for trip booking and an Admin module for destinations and reservations.',
+            'Crafted a responsive front-end interface ensuring smooth navigation across devices.',
+          ],
+          architectureNodes: [
+            { layer: 'Responsive UI', detail: 'Cross-device trip browsing and reservation flow' },
+            { layer: 'Application Tier', detail: 'PHP controllers for destination and booking CRUD' },
+            { layer: 'Persistence', detail: 'MySQL relational records for packages and bookings' },
+          ],
+          accentHex: '#D97706',
+          bgGradient: 'linear-gradient(135deg, #451A03 0%, #92400E 50%, #D97706 100%)',
+        },
+      ];
+
+      const EXPERIENCES = [
+        {
+          role: "Director's Secretary",
+          organization: "St Joseph's Institute of Management",
+          period: '2026 – Present',
+          responsibilities: [
+            'Manage important documents, official emails, and daily executive schedules for the Director.',
+            'Schedule and coordinate meetings across faculty, students, and administrative staff.',
+            'Coordinate directly with external vendors for institutional and college events.',
+            'Serve as the first point of contact for admission inquiries as part of the admission team.',
+            'Design visual banners and promotional material for college events and announcements.',
+          ],
+        },
+        {
+          role: 'Validation Associate and Data Annotator',
+          organization: 'Entrupy India Private Limited',
+          period: '2025 – 2026',
+          responsibilities: [
+            'Validated and annotated structured datasets related to luxury items with high precision and consistency.',
+            'Adhered strictly to quality assurance guidelines to deliver reliable, error-free production data.',
+          ],
+        },
+      ];
+
+      const SKILL_GROUPS = [
+        { category: 'Databases', accentHex: '#2563EB', items: ['MySQL', 'MongoDB'] },
+        { category: 'Programming & Web', accentHex: '#0D9488', items: ['Python', 'PHP', 'HTML', 'JavaScript'] },
+        { category: 'Frameworks & Runtime', accentHex: '#E11D48', items: ['Django', 'React.js', 'Node.js', 'Express.js'] },
+        { category: 'Tools & Craft', accentHex: '#D97706', items: ['XAMPP', 'Front-end Development', 'UI/UX Design', 'Data Validation & Annotation'] },
+        { category: 'Leadership & Interpersonal', accentHex: '#7C3AED', items: ['Communication', 'Time Management', 'Problem Solving', 'Leadership', 'Coordination'] },
+      ];
+
+      const EDUCATION = [
+        {
+          degree: 'Master of Computer Applications (MCA)',
+          shortTitle: 'MCA',
+          institution: 'St Agnes College (Autonomous), Mangalore',
+          period: '2023 – 2025',
+          scoreLabel: 'CGPA',
+          scoreValue: '8.07',
+          accent: '#4F46E5',
+        },
+        {
+          degree: 'Bachelor of Computer Applications (BCA)',
+          shortTitle: 'BCA',
+          institution: 'St Agnes College (Autonomous), Mangalore',
+          period: '2021 – 2023',
+          scoreLabel: 'CGPA',
+          scoreValue: '8.41',
+          accent: '#0D9488',
+        },
+        {
+          degree: 'Pre-University Course (PUC)',
+          shortTitle: 'PUC',
+          institution: 'Sacred Heart PU College, Madanthyar',
+          period: '2019 – 2020',
+          scoreLabel: 'Aggregate',
+          scoreValue: '87%',
+          accent: '#D97706',
+        },
+      ];
+
+      const CERTIFICATIONS = [
+        { index: '01', title: 'Full Stack E-commerce React Project', issuer: 'Greatstack', focus: 'React.js & Full-Stack E-Commerce Workflows' },
+        { index: '02', title: 'AI for Everyone', issuer: 'Coursera', focus: 'AI Strategy, Capabilities & Real-World Integration' },
+        { index: '03', title: 'Geo-data Sharing and Cybersecurity', issuer: 'ISRO', focus: 'Geospatial Data Governance & Security Fundamentals' },
+        { index: '04', title: 'Fundamentals of Digital Marketing', issuer: 'Google', focus: 'Digital Presence, Analytics & Audience Outreach' },
+        { index: '05', title: 'Front-end Development (HTML)', issuer: 'Great Learning', focus: 'Semantic HTML & Accessible Web Structure' },
+      ];
+
+      const ACHIEVEMENTS = [
+        { title: 'MCA Class Leader', context: 'Elected student representative coordinating academic communication and cohort initiatives during MCA.' },
+        { title: "Principal's Roll of Honour — MCA", context: 'Awarded academic recognition for both 1st and 2nd semesters of the Master of Computer Applications program.' },
+        { title: 'Research Paper Presentation — Srinivas University', context: 'Presented "The Role of Artificial Intelligence in Job Creation vs Job Displacement" at Srinivas University.' },
+        { title: 'BCA Distinction Merit Certificate', context: 'Recognized with a merit certificate for graduating with distinction in Bachelor of Computer Applications.' },
+        { title: 'Collegiate & Inter-Department Recognition', context: 'Won prizes across intra- and inter-department competitions at St Agnes College and participated in an intercollegiate fest.' },
+        { title: 'Best Outgoing Student Award', context: 'Honoured with the Best Outgoing Student award in high school for overall academic and co-curricular leadership.' },
+      ];
+
+      const MARQUEE_ITEMS = [
+        'Full-Stack Web Development',
+        'MySQL & MongoDB',
+        'Python & Django',
+        'React.js & Node.js',
+        'PHP & XAMPP',
+        'UI/UX Design',
+        'Data Validation & Annotation',
+        'Executive Coordination',
+      ];
+
+      function renderProjectArtwork(project) {
+        if (project.id === 'dress-shop') {
+          return `
+            <div class="relative flex h-full w-full items-center justify-center p-5" style="background: ${project.bgGradient}">
+              <div class="grid w-full max-w-sm grid-cols-3 gap-2.5">
+                <div class="col-span-2 rounded-lg bg-white/95 p-3 shadow-lg">
+                  <div class="flex items-center justify-between border-b border-zinc-100 pb-2">
+                    <span class="font-mono text-[10px] font-medium text-zinc-500">Catalog · Apparel</span>
+                    <span class="font-mono text-[10px] font-semibold text-[#E11D48]">In Stock</span>
+                  </div>
+                  <div class="mt-2.5 grid grid-cols-2 gap-2">
+                    <div class="rounded-md bg-rose-50 p-2"><div class="h-8 rounded bg-rose-200/70"></div><div class="mt-1.5 h-1.5 w-3/4 rounded bg-rose-300"></div></div>
+                    <div class="rounded-md bg-zinc-100 p-2"><div class="h-8 rounded bg-zinc-200"></div><div class="mt-1.5 h-1.5 w-2/3 rounded bg-zinc-300"></div></div>
+                  </div>
+                </div>
+                <div class="flex flex-col justify-between rounded-lg bg-white/95 p-3 shadow-lg">
+                  <div>
+                    <div class="font-mono text-[10px] font-medium text-zinc-500">Checkout</div>
+                    <div class="mt-2 space-y-1.5"><div class="h-1.5 w-full rounded bg-zinc-200"></div><div class="h-1.5 w-4/5 rounded bg-zinc-200"></div></div>
+                  </div>
+                  <div class="mt-3 rounded bg-[#E11D48] py-1 text-center font-mono text-[10px] font-medium text-white">Pay Now</div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+        if (project.id === 'car-rental') {
+          return `
+            <div class="relative flex h-full w-full items-center justify-center p-5" style="background: ${project.bgGradient}">
+              <div class="w-full max-w-sm space-y-2.5">
+                <div class="flex items-center justify-between rounded-lg bg-white/95 px-3.5 py-2.5 shadow-lg">
+                  <div><div class="font-mono text-[10px] text-zinc-500">Fleet Admin</div><div class="text-xs font-semibold text-zinc-900">Vehicle Availability</div></div>
+                  <div class="flex gap-1.5 font-mono text-[10px]"><span class="rounded bg-zinc-100 px-2 py-0.5 text-zinc-700">12 Active</span><span class="rounded bg-blue-100 px-2 py-0.5 text-[#2563EB]">Booked</span></div>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <div class="rounded-lg bg-white/95 p-3 shadow-lg"><div class="font-mono text-[10px] text-zinc-500">Reservation</div><div class="mt-1 text-xs font-semibold text-zinc-900">User Portal</div><div class="mt-2 h-1.5 w-4/5 rounded bg-zinc-200"></div></div>
+                  <div class="rounded-lg bg-white/95 p-3 shadow-lg"><div class="font-mono text-[10px] text-zinc-500">Django Engine</div><div class="mt-1 text-xs font-semibold text-zinc-900">Auto-Invoice</div><div class="mt-2 h-1.5 w-3/4 rounded bg-blue-300"></div></div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+        if (project.id === 'blood-bank') {
+          return `
+            <div class="relative flex h-full w-full items-center justify-center p-5" style="background: ${project.bgGradient}">
+              <div class="w-full max-w-sm space-y-2.5">
+                <div class="grid grid-cols-3 gap-2">
+                  ${['Blood Bank', 'Donor / User', 'Admin']
+                    .map((role) => `<div class="rounded-lg bg-white/95 px-2 py-2 text-center shadow-lg"><div class="font-mono text-[10px] text-zinc-500">Module</div><div class="mt-0.5 text-[11px] font-semibold text-zinc-900 truncate">${role}</div></div>`)
+                    .join('')}
+                </div>
+                <div class="rounded-lg bg-white/95 p-3 shadow-lg">
+                  <div class="flex items-center justify-between text-[11px]"><span class="font-medium text-zinc-700">Live Unit Inventory</span><span class="font-mono text-[10px] font-semibold text-[#0D9488]">MySQL Sync</span></div>
+                  <div class="mt-2.5 grid grid-cols-4 gap-2 font-mono text-[10px]">
+                    ${[{ g: 'O+', u: '24u' }, { g: 'A+', u: '18u' }, { g: 'B+', u: '15u' }, { g: 'AB-', u: '06u' }]
+                      .map((x) => `<div class="rounded bg-teal-50 px-2 py-1.5 text-center"><div class="font-semibold text-zinc-900">${x.g}</div><div class="text-teal-700 tabular-nums">${x.u}</div></div>`)
+                      .join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+        return `
+          <div class="relative flex h-full w-full items-center justify-center p-5" style="background: ${project.bgGradient}">
+            <div class="grid w-full max-w-sm grid-cols-12 gap-2.5">
+              <div class="col-span-7 rounded-lg bg-white/95 p-3 shadow-lg">
+                <div class="font-mono text-[10px] text-zinc-500">Trip Planner</div>
+                <div class="mt-1 text-xs font-semibold text-zinc-900">Destinations &amp; Packages</div>
+                <div class="mt-3 space-y-2">
+                  <div class="flex items-center justify-between rounded bg-amber-50 px-2.5 py-1.5 text-[10px]"><span class="font-medium text-zinc-800">Coastal Circuit</span><span class="font-mono text-amber-800">3 Days</span></div>
+                  <div class="flex items-center justify-between rounded bg-zinc-100 px-2.5 py-1.5 text-[10px]"><span class="font-medium text-zinc-800">Heritage Trail</span><span class="font-mono text-zinc-500">5 Days</span></div>
+                </div>
+              </div>
+              <div class="col-span-5 flex flex-col justify-between rounded-lg bg-white/95 p-3 shadow-lg">
+                <div><div class="font-mono text-[10px] text-zinc-500">Admin Desk</div><div class="mt-1 text-xs font-semibold text-zinc-900">Reservations</div></div>
+                <div class="space-y-1.5"><div class="h-1.5 w-full rounded bg-zinc-200"></div><div class="h-1.5 w-3/4 rounded bg-amber-400"></div></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // State
+      let activePillarId = HERO_PILLARS[0].id;
+      let deckIndex = 0;
+      let activeFilter = 'all';
+      let viewMode = 'bento';
+      let hoveredProjectId = PROJECTS[0].id;
+
+      // Render Hero Pillars
+      function renderHeroPillars() {
+        const tabsEl = document.getElementById('hero-pillar-tabs');
+        const panelEl = document.getElementById('hero-pillar-panel');
+        const current = HERO_PILLARS.find((p) => p.id === activePillarId) || HERO_PILLARS[0];
+
+        tabsEl.innerHTML = HERO_PILLARS.map((p, idx) => {
+          const isActive = p.id === current.id;
+          return `
+            <button
+              type="button"
+              data-pillar="${p.id}"
+              class="relative flex items-center gap-2 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${isActive ? 'text-white' : 'text-zinc-400 hover:text-zinc-200'}"
+            >
+              <span class="font-mono text-[11px] text-[#A5B4FC] tabular-nums">0${idx + 1}.</span>
+              <span>${p.label}</span>
+              ${isActive ? '<span class="absolute right-0 bottom-0 left-0 h-[1.5px] bg-[#818CF8]"></span>' : ''}
+            </button>
+          `;
+        }).join('');
+
+        panelEl.innerHTML = `
+          <div class="fade-swap grid grid-cols-1 gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 sm:grid-cols-12 sm:items-center">
+            <div class="sm:col-span-7">
+              <p class="text-xs font-semibold text-white">${current.headline}</p>
+              <p class="mt-1 text-xs leading-relaxed text-zinc-400">${current.description}</p>
+            </div>
+            <dl class="space-y-1.5 border-t border-white/10 pt-3 text-[11px] sm:col-span-5 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-4">
+              ${current.specs
+                .map((s) => `<div class="flex justify-between gap-2"><dt class="text-zinc-500 shrink-0">${s.label}</dt><dd class="truncate text-right font-medium text-zinc-200">${s.value}</dd></div>`)
+                .join('')}
+            </dl>
+          </div>
+        `;
+
+        tabsEl.querySelectorAll('button[data-pillar]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activePillarId = btn.dataset.pillar;
+            renderHeroPillars();
+          });
+        });
+      }
+
+      // Render Hero Folio Deck
+      function renderHeroDeck() {
+        const proj = PROJECTS[deckIndex] || PROJECTS[0];
+        document.getElementById('deck-counter').textContent = `Featured Folio · ${proj.index} / 04`;
+        document.getElementById('deck-summary').textContent = proj.summary;
+
+        const dotsEl = document.getElementById('deck-dots');
+        dotsEl.innerHTML = PROJECTS.map((p, idx) => `
+          <button
+            type="button"
+            data-deck="${idx}"
+            aria-label="Show ${p.title}"
+            class="h-7 min-w-[28px] rounded-md font-mono text-[11px] font-medium transition-colors cursor-pointer ${
+              idx === deckIndex ? 'bg-white text-zinc-950' : 'bg-white/5 text-zinc-400 hover:bg-white/10 hover:text-white'
+            }"
+          >${p.index}</button>
+        `).join('');
+
+        dotsEl.querySelectorAll('button[data-deck]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            deckIndex = Number(btn.dataset.deck);
+            renderHeroDeck();
+          });
+        });
+
+        document.getElementById('deck-stage').innerHTML = `
+          <div class="fade-swap relative h-full w-full">
+            ${renderProjectArtwork(proj)}
+            <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0E0E12]/90 via-[#0E0E12]/20 to-transparent"></div>
+            <div aria-hidden="true" class="absolute right-0 bottom-0 left-0 h-1" style="background-color: ${proj.accentHex}"></div>
+            <div class="absolute right-4 bottom-4 left-4">
+              <p class="font-mono text-[11px] font-medium text-zinc-300">${proj.stackLabel}</p>
+              <h2 class="mt-1 font-display text-xl font-semibold tracking-tight text-white">${proj.title}</h2>
+            </div>
+          </div>
+        `;
+      }
+
+      // Render Marquee
+      function renderMarquee() {
+        const track = document.getElementById('marquee-track');
+        track.innerHTML = [...MARQUEE_ITEMS, ...MARQUEE_ITEMS]
+          .map((item) => `<span class="flex items-center gap-8 whitespace-nowrap"><span>${item}</span><span class="text-[#818CF8]">·</span></span>`)
+          .join('');
+      }
+
+      // Render Projects
+      function renderProjects() {
+        const filters = [
+          { id: 'all', label: 'All Projects' },
+          { id: 'mern', label: 'MERN Stack' },
+          { id: 'django', label: 'Python & Django' },
+          { id: 'php', label: 'PHP & MySQL' },
+        ];
+
+        const filterEl = document.getElementById('project-filters');
+        filterEl.innerHTML = filters
+          .map((f) => `
+            <button
+              type="button"
+              data-filter="${f.id}"
+              class="min-h-[36px] rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                activeFilter === f.id ? 'bg-[#0E0E12] text-white' : 'text-zinc-600 hover:text-zinc-950'
+              }"
+            >${f.label}</button>
+          `)
+          .join('');
+
+        filterEl.querySelectorAll('button[data-filter]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeFilter = btn.dataset.filter;
+            renderProjects();
+          });
+        });
+
+        const bentoBtn = document.getElementById('view-bento-btn');
+        const indexBtn = document.getElementById('view-index-btn');
+        bentoBtn.className = `inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+          viewMode === 'bento' ? 'bg-white text-zinc-950 shadow-sm' : 'text-zinc-600 hover:text-zinc-950'
+        }`;
+        indexBtn.className = `inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+          viewMode === 'index' ? 'bg-white text-zinc-950 shadow-sm' : 'text-zinc-600 hover:text-zinc-950'
+        }`;
+
+        const visible = activeFilter === 'all' ? PROJECTS : PROJECTS.filter((p) => p.category === activeFilter);
+        const container = document.getElementById('projects-container');
+
+        if (viewMode === 'bento') {
+          container.innerHTML = `
+            <div class="grid grid-cols-1 gap-7 md:grid-cols-2">
+              ${visible
+                .map((project, index) => {
+                  const isWide = activeFilter === 'all' && (index === 0 || index === 3);
+                  return `
+                    <article
+                      class="group overflow-hidden rounded-2xl border border-zinc-200 bg-[#F7F7F9] transition-all duration-200 hover:-translate-y-1 hover:shadow-xl ${
+                        isWide ? 'md:col-span-2 grid grid-cols-1 lg:grid-cols-12' : 'flex flex-col justify-between'
+                      }"
+                    >
+                      <div
+                        data-open-project="${project.id}"
+                        class="relative cursor-pointer overflow-hidden ${
+                          isWide ? `aspect-[4/3] lg:aspect-auto lg:min-h-[340px] lg:col-span-6 ${index === 3 ? 'lg:order-2' : ''}` : 'aspect-[4/3] w-full'
+                        }"
+                      >
+                        ${renderProjectArtwork(project)}
+                        <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-zinc-950/75 via-zinc-950/15 to-transparent"></div>
+                        <div aria-hidden="true" class="absolute right-0 bottom-0 left-0 h-1" style="background-color: ${project.accentHex}"></div>
+                        <div class="absolute right-4 bottom-3 left-4 flex items-center justify-between gap-2 text-xs font-medium text-white">
+                          <span class="font-mono tabular-nums">${project.index} · ${project.stackLabel}</span>
+                        </div>
+                      </div>
+
+                      <div class="flex flex-col justify-between p-6 sm:p-8 ${isWide ? `lg:col-span-6 ${index === 3 ? 'lg:order-1' : ''}` : 'flex-1'}">
+                        <div>
+                          <span class="font-mono text-xs font-semibold tabular-nums" style="color: ${project.accentHex}">Case Study ${project.index}</span>
+                          <h3 class="mt-1.5 font-display text-2xl font-semibold tracking-tight text-zinc-950">${project.title}</h3>
+                          <p class="mt-2.5 text-sm leading-relaxed text-zinc-600">${project.summary}</p>
+                          <ul class="mt-5 space-y-2 border-t border-zinc-200/80 pt-4 text-sm text-zinc-700">
+                            ${project.highlights
+                              .map((b) => `<li class="flex items-start gap-2.5"><span aria-hidden="true" class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style="background-color: ${project.accentHex}"></span><span>${b}</span></li>`)
+                              .join('')}
+                          </ul>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between gap-3 border-t border-zinc-200/80 pt-4">
+                          <span class="truncate text-xs font-medium text-zinc-500">${project.modules.join(' · ')}</span>
+                          <button
+                            type="button"
+                            data-open-project="${project.id}"
+                            class="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold hover:bg-zinc-200/60 whitespace-nowrap shrink-0 cursor-pointer"
+                            style="color: ${project.accentHex}"
+                          >
+                            Inspect Project ↗
+                          </button>
+                        </div>
+                      </div>
+                    </article>
+                  `;
+                })
+                .join('')}
+            </div>
+          `;
+        } else {
+          const preview = visible.find((p) => p.id === hoveredProjectId) || visible[0];
+          container.innerHTML = `
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+              <div class="divide-y divide-zinc-200 border-t border-b border-zinc-200 lg:col-span-7">
+                ${visible
+                  .map((project) => {
+                    const active = preview.id === project.id;
+                    return `
+                      <div
+                        data-hover-project="${project.id}"
+                        data-open-project="${project.id}"
+                        role="button"
+                        tabindex="0"
+                        class="group flex cursor-pointer items-center justify-between gap-4 py-6 px-3 transition-colors ${active ? 'bg-[#F7F7F9]' : 'bg-white hover:bg-[#F7F7F9]'}"
+                      >
+                        <div class="min-w-0">
+                          <div class="flex items-center gap-3 text-xs text-zinc-500">
+                            <span class="font-mono font-semibold tabular-nums" style="color: ${project.accentHex}">${project.index}</span>
+                            <span aria-hidden="true">·</span>
+                            <span class="truncate">${project.stackLabel}</span>
+                          </div>
+                          <h3 class="mt-1.5 font-display text-2xl font-semibold tracking-tight text-zinc-950">${project.title}</h3>
+                          <p class="mt-1.5 line-clamp-2 text-sm text-zinc-600">${project.summary}</p>
+                        </div>
+                        <span
+                          class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-zinc-200 transition-colors"
+                          style="${active ? `background-color: ${project.accentHex}; color: #fff; border-color: transparent;` : 'background: #fff; color: #3f3f46;'}"
+                        >↗</span>
+                      </div>
+                    `;
+                  })
+                  .join('')}
+              </div>
+
+              <div class="lg:sticky lg:top-24 lg:col-span-5">
+                <div class="overflow-hidden rounded-2xl border border-zinc-200 bg-[#F7F7F9] p-4">
+                  <div class="relative aspect-[4/3] w-full overflow-hidden rounded-xl">${renderProjectArtwork(preview)}</div>
+                  <div class="mt-4 px-1">
+                    <p class="font-mono text-xs font-semibold" style="color: ${preview.accentHex}">${preview.index} · ${preview.modules.join(' · ')}</p>
+                    <p class="mt-1.5 font-display text-lg font-semibold text-zinc-950">${preview.title}</p>
+                    <button type="button" data-open-project="${preview.id}" class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#4F46E5] hover:underline cursor-pointer">
+                      Open Full Architecture ↗
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+
+          container.querySelectorAll('[data-hover-project]').forEach((row) => {
+            row.addEventListener('mouseenter', () => {
+              if (hoveredProjectId !== row.dataset.hoverProject) {
+                hoveredProjectId = row.dataset.hoverProject;
+                renderProjects();
+              }
+            });
+          });
+        }
+
+        container.querySelectorAll('[data-open-project]').forEach((el) => {
+          el.addEventListener('click', () => openProjectModal(el.dataset.openProject));
+        });
+      }
+
+      // Project Modal
+      function openProjectModal(projectId) {
+        const project = PROJECTS.find((p) => p.id === projectId);
+        if (!project) return;
+        const modal = document.getElementById('project-modal');
+        const card = document.getElementById('project-modal-card');
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-4 border-b border-zinc-200 pb-5">
+            <div>
+              <p class="text-xs font-semibold" style="color: ${project.accentHex}">System ${project.index} · ${project.stackLabel}</p>
+              <h3 id="project-modal-title" class="mt-1.5 font-display text-2xl font-semibold tracking-tight text-zinc-950">${project.title}</h3>
+            </div>
+            <button type="button" id="close-project-modal" aria-label="Close project details" class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-zinc-200 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950 cursor-pointer">✕</button>
+          </div>
+          <div class="mt-5 aspect-[16/9] w-full overflow-hidden rounded-xl border border-zinc-200">${renderProjectArtwork(project)}</div>
+          <p class="mt-6 text-sm leading-relaxed text-zinc-700">${project.summary}</p>
+          <div class="mt-6">
+            <h4 class="font-display text-sm font-semibold text-zinc-950">System Layers &amp; Modules</h4>
+            <dl class="mt-3 divide-y divide-zinc-200 rounded-xl border border-zinc-200 bg-zinc-50">
+              ${project.architectureNodes
+                .map((n) => `<div class="flex flex-col gap-1 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4"><dt class="font-mono text-xs font-medium text-zinc-500">${n.layer}</dt><dd class="text-sm font-medium text-zinc-900 sm:text-right">${n.detail}</dd></div>`)
+                .join('')}
+            </dl>
+          </div>
+          <div class="mt-6">
+            <h4 class="font-display text-sm font-semibold text-zinc-950">Key Deliverables</h4>
+            <ul class="mt-3 space-y-2 text-sm text-zinc-700">
+              ${project.highlights
+                .map((h) => `<li class="flex items-start gap-2.5"><span aria-hidden="true" class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style="background-color: ${project.accentHex}"></span><span>${h}</span></li>`)
+                .join('')}
+            </ul>
+          </div>
+        `;
+        modal.classList.remove('hidden');
+        document.getElementById('close-project-modal').addEventListener('click', () => modal.classList.add('hidden'));
+      }
+
+      // Render Static Data Sections
+      function renderExperienceAndSkills() {
+        document.getElementById('skills-list').innerHTML = SKILL_GROUPS.map(
+          (g) => `
+            <div class="py-3.5 first:pt-0 last:pb-0">
+              <dt class="text-xs font-semibold" style="color: ${g.accentHex}">${g.category}</dt>
+              <dd class="mt-1.5 text-sm font-medium leading-relaxed text-zinc-900">${g.items.join(' <span aria-hidden="true" class="mx-1.5 text-zinc-300">·</span> ')}</dd>
+            </div>
+          `,
+        ).join('');
+
+        document.getElementById('experience-list').innerHTML = EXPERIENCES.map(
+          (e, idx) => `
+            <article class="reveal py-8 first:pt-6 last:pb-6">
+              <div class="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
+                <div class="flex items-baseline gap-3">
+                  <span class="font-mono text-xs font-semibold text-[#4F46E5] tabular-nums">0${idx + 1}</span>
+                  <div>
+                    <h3 class="font-display text-2xl font-semibold tracking-tight text-zinc-950">${e.role}</h3>
+                    <p class="mt-0.5 text-sm font-semibold text-[#0D9488]">${e.organization}</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-medium text-zinc-500 tabular-nums whitespace-nowrap shrink-0 pl-7 sm:pl-0">${e.period}</span>
+              </div>
+              <ul class="mt-5 space-y-3 pl-7 text-sm leading-relaxed text-zinc-700">
+                ${e.responsibilities.map((r) => `<li class="flex items-start gap-2.5"><span aria-hidden="true" class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#4F46E5]"></span><span>${r}</span></li>`).join('')}
+              </ul>
+            </article>
+          `,
+        ).join('');
+      }
+
+      function renderCredentials() {
+        document.getElementById('education-grid').innerHTML = EDUCATION.map(
+          (edu) => `
+            <article class="reveal relative flex flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200 bg-[#F7F7F9] p-6 transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
+              <div aria-hidden="true" class="absolute top-0 right-0 left-0 h-1" style="background-color: ${edu.accent}"></div>
+              <div>
+                <div class="flex items-center justify-between gap-3 text-xs text-zinc-500">
+                  <span class="font-mono font-medium tabular-nums">${edu.period}</span>
+                  <span class="font-mono text-xs font-medium text-zinc-500">${edu.shortTitle}</span>
+                </div>
+                <div class="mt-4 font-display text-4xl font-semibold tracking-tight tabular-nums" style="color: ${edu.accent}">
+                  ${edu.scoreValue}<span class="ml-2 font-sans text-xs font-medium text-zinc-500">${edu.scoreLabel}</span>
+                </div>
+                <h3 class="mt-3 font-display text-lg font-semibold tracking-tight text-zinc-950">${edu.degree}</h3>
+                <p class="mt-1 text-sm text-zinc-600">${edu.institution}</p>
+              </div>
+            </article>
+          `,
+        ).join('');
+
+        document.getElementById('certs-list').innerHTML = CERTIFICATIONS.map(
+          (c) => `
+            <div class="flex items-baseline justify-between gap-4 py-4 px-2 hover:bg-[#F7F7F9]">
+              <div>
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs font-semibold text-[#4F46E5] tabular-nums">${c.index}</span>
+                  <span class="text-sm font-semibold text-zinc-950">${c.title}</span>
+                </div>
+                <p class="mt-1 pl-7 text-xs text-zinc-600">${c.focus}</p>
+              </div>
+              <span class="font-mono text-xs font-medium text-zinc-700 whitespace-nowrap shrink-0">${c.issuer}</span>
+            </div>
+          `,
+        ).join('');
+
+        document.getElementById('achievements-list').innerHTML = ACHIEVEMENTS.map(
+          (a, idx) => `
+            <li class="py-4 px-2 hover:bg-[#F7F7F9]">
+              <div class="flex items-baseline gap-3">
+                <span class="font-mono text-xs font-semibold text-[#0D9488] tabular-nums">0${idx + 1}</span>
+                <div class="text-sm font-semibold text-zinc-950">${a.title}</div>
+              </div>
+              <p class="mt-1 pl-7 text-xs leading-relaxed text-zinc-600">${a.context}</p>
+            </li>
+          `,
+        ).join('');
+      }
+
+      function buildResumeMarkup() {
+        return `
+          <div class="mx-auto max-w-3xl rounded-xl border border-zinc-200 bg-white p-8 text-zinc-900 shadow-sm sm:p-10 font-sans">
+            <div class="border-b-2 border-[#1E3A8A] pb-4 text-center">
+              <h1 class="font-sans text-2xl font-bold tracking-wide text-[#1E3A8A]">ENVITA ALBUQUERQUE</h1>
+              <p class="mt-1 text-sm text-zinc-700">${EMAIL}</p>
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">PROFESSIONAL SUMMARY</h2>
+              <p class="mt-2 text-xs leading-relaxed text-zinc-800">
+                MCA graduate with a strong foundation in databases (MySQL, MongoDB), web development, and problem-solving. Built four full-stack projects using PHP, Python (Django), and the MERN stack. Hands-on experience in data validation and annotation, along with strong communication, coordination, and time-management skills from an administrative role. Eager to apply my technical skills in a growth-focused role and keep learning.
+              </p>
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">TECHNICAL SKILLS</h2>
+              <ul class="mt-2 space-y-1 text-xs text-zinc-800">
+                <li><strong>Databases:</strong> MySQL, MongoDB</li>
+                <li><strong>Programming and Web:</strong> Python, PHP, HTML, JavaScript</li>
+                <li><strong>Frameworks:</strong> Django, React.js, Node.js, Express.js</li>
+                <li><strong>Tools:</strong> XAMPP</li>
+                <li><strong>Other:</strong> Front-end development, UI/UX design, data validation and annotation</li>
+              </ul>
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">EXPERIENCE</h2>
+              ${EXPERIENCES.map(
+                (e) => `
+                  <div class="mt-3">
+                    <div class="flex items-baseline justify-between text-xs font-bold text-zinc-900">
+                      <span>${e.role}</span><span class="font-normal text-zinc-600">${e.period}</span>
+                    </div>
+                    <p class="text-xs italic text-zinc-700">${e.organization}</p>
+                    <ul class="mt-1 list-disc space-y-0.5 pl-4 text-xs text-zinc-800">
+                      ${e.responsibilities.map((r) => `<li>${r}</li>`).join('')}
+                    </ul>
+                  </div>
+                `,
+              ).join('')}
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">PROJECTS</h2>
+              ${PROJECTS.map(
+                (p) => `
+                  <div class="mt-3">
+                    <div class="flex items-baseline justify-between text-xs">
+                      <strong class="text-zinc-900">${p.title}</strong>
+                      <span class="text-zinc-600">${p.stackLabel.replace(/ · /g, ', ')}</span>
+                    </div>
+                    <ul class="mt-1 list-disc space-y-0.5 pl-4 text-xs text-zinc-800">
+                      ${p.highlights.map((h) => `<li>${h}</li>`).join('')}
+                    </ul>
+                  </div>
+                `,
+              ).join('')}
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">EDUCATION</h2>
+              <div class="mt-2 space-y-2 text-xs">
+                ${EDUCATION.map(
+                  (ed) => `
+                    <div>
+                      <div class="flex justify-between font-bold text-zinc-900"><span>${ed.degree}</span><span class="font-normal text-zinc-600">${ed.period}</span></div>
+                      <p class="italic text-zinc-700">${ed.institution} | ${ed.scoreLabel}: ${ed.scoreValue}</p>
+                    </div>
+                  `,
+                ).join('')}
+              </div>
+            </div>
+
+            <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">CERTIFICATIONS</h2>
+                <ul class="mt-2 list-disc space-y-0.5 pl-4 text-xs text-zinc-800">
+                  ${CERTIFICATIONS.map((c) => `<li>${c.title} – ${c.issuer}</li>`).join('')}
+                </ul>
+              </div>
+              <div>
+                <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">SOFT SKILLS</h2>
+                <p class="mt-2 text-xs text-zinc-800">Communication | Time management | Problem solving | Leadership | Coordination</p>
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <h2 class="border-b border-[#1E3A8A]/40 pb-1 font-sans text-xs font-bold tracking-wider text-[#1E3A8A]">ACHIEVEMENTS AND LEADERSHIP</h2>
+              <ul class="mt-2 list-disc space-y-0.5 pl-4 text-xs text-zinc-800">
+                ${ACHIEVEMENTS.map((a) => `<li><strong>${a.title}:</strong> ${a.context}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+      }
+
+      function openResumeModal() {
+        const html = buildResumeMarkup();
+        document.getElementById('resume-modal-body').innerHTML = html;
+        document.getElementById('resume-print-sheet').innerHTML = html;
+        document.getElementById('resume-modal').classList.remove('hidden');
+      }
+
+      // Initialize Everything
+      document.addEventListener('DOMContentLoaded', () => {
+        renderHeroPillars();
+        renderHeroDeck();
+        renderMarquee();
+        renderProjects();
+        renderExperienceAndSkills();
+        renderCredentials();
+
+        // Scroll Progress Bar
+        const progressEl = document.getElementById('scroll-progress');
+        window.addEventListener(
+          'scroll',
+          () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+            progressEl.style.transform = `scaleX(${ratio})`;
+          },
+          { passive: true },
+        );
+
+        // Reveal on Scroll
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 },
+        );
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // Hero Deck Next & Auto-Cycle
+        document.getElementById('deck-next-btn').addEventListener('click', () => {
+          deckIndex = (deckIndex + 1) % PROJECTS.length;
+          renderHeroDeck();
+        });
+        setInterval(() => {
+          deckIndex = (deckIndex + 1) % PROJECTS.length;
+          renderHeroDeck();
+        }, 5200);
+
+        // View Switchers
+        document.getElementById('view-bento-btn').addEventListener('click', () => {
+          viewMode = 'bento';
+          renderProjects();
+        });
+        document.getElementById('view-index-btn').addEventListener('click', () => {
+          viewMode = 'index';
+          renderProjects();
+        });
+
+        // Mobile Drawer
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const iconMenu = document.getElementById('icon-menu');
+        const iconClose = document.getElementById('icon-close');
+        function setMobileOpen(open) {
+          mobileDrawer.classList.toggle('hidden', !open);
+          iconMenu.classList.toggle('hidden', open);
+          iconClose.classList.toggle('hidden', !open);
+          mobileBtn.setAttribute('aria-expanded', String(open));
+        }
+        mobileBtn.addEventListener('click', () => setMobileOpen(mobileDrawer.classList.contains('hidden')));
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => setMobileOpen(false));
+        });
+
+        // Credentials Mobile Tabs
+        const certsTabBtn = document.getElementById('cred-tab-certs');
+        const achTabBtn = document.getElementById('cred-tab-ach');
+        const certsCol = document.getElementById('certs-column');
+        const achCol = document.getElementById('achievements-column');
+        certsTabBtn.addEventListener('click', () => {
+          certsCol.classList.remove('hidden');
+          achCol.classList.add('hidden');
+          certsTabBtn.className = 'rounded-lg bg-white px-3.5 py-2 text-xs font-semibold text-zinc-950 shadow-sm cursor-pointer';
+          achTabBtn.className = 'rounded-lg px-3.5 py-2 text-xs font-semibold text-zinc-600 cursor-pointer';
+        });
+        achTabBtn.addEventListener('click', () => {
+          achCol.classList.remove('hidden');
+          certsCol.classList.add('hidden');
+          achTabBtn.className = 'rounded-lg bg-white px-3.5 py-2 text-xs font-semibold text-zinc-950 shadow-sm cursor-pointer';
+          certsTabBtn.className = 'rounded-lg px-3.5 py-2 text-xs font-semibold text-zinc-600 cursor-pointer';
+        });
+
+        // Resume Modal Triggers
+        ['open-resume-nav', 'open-resume-mobile', 'open-resume-hero', 'open-resume-contact', 'open-resume-footer'].forEach((id) => {
+          const btn = document.getElementById(id);
+          if (btn) btn.addEventListener('click', () => { setMobileOpen(false); openResumeModal(); });
+        });
+        document.getElementById('close-resume-btn').addEventListener('click', () => {
+          document.getElementById('resume-modal').classList.add('hidden');
+        });
+        document.getElementById('print-resume-btn').addEventListener('click', () => window.print());
+
+        // Backdrop & Escape Close
+        ['project-modal', 'resume-modal'].forEach((id) => {
+          const modal = document.getElementById(id);
+          modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.classList.add('hidden');
+          });
+        });
+        window.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            document.getElementById('project-modal').classList.add('hidden');
+            document.getElementById('resume-modal').classList.add('hidden');
+          }
+        });
+
+        // Clipboard Actions
+        async function copyText(text, btnEl, defaultText, copiedText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            btnEl.textContent = copiedText;
+          } catch {
+            btnEl.textContent = 'Copy not available';
+          }
+          setTimeout(() => { btnEl.textContent = defaultText; }, 2000);
+        }
+
+        const copyEmailBtn = document.getElementById('copy-email-btn');
+        copyEmailBtn.addEventListener('click', () => copyText(EMAIL, copyEmailBtn, 'Copy', 'Copied ✓'));
+
+        const shareBtn = document.getElementById('share-link-btn');
+        shareBtn.addEventListener('click', () => copyText(window.location.href, shareBtn, 'Share Portfolio Link', 'Portfolio Link Copied ✓'));
+      });
+    </script>
+  </body>
+</html>
